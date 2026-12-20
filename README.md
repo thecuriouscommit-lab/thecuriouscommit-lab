@@ -1,4 +1,4 @@
-# The Curious Commit 🪛
+# The Curious Commit 🗃️
 
 Let’s build small projects with AI, take the code apart, and learn how it works. If it breaks, even better.
 
